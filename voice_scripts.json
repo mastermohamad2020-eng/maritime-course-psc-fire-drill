@@ -1,0 +1,269 @@
+{
+  "lesson_info": {
+    "id": "lesson_01",
+    "title": "Fire Drill Deficiency During PSC Inspection",
+    "title_ar": "قصور في تدريب الحريق أثناء تفتيش PSC",
+    "module": "Module 1 - Drills & Emergency Preparedness",
+    "duration_minutes": 8,
+    "languages": ["en", "ar"]
+  },
+
+  "voice_mapping": {
+    "narrator_en": {
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "voice_name": "Adam",
+      "description": "Professional male narrator - English",
+      "settings": {
+        "stability": 0.55,
+        "similarity_boost": 0.75,
+        "style": 0.30,
+        "use_speaker_boost": true
+      }
+    },
+    "narrator_ar": {
+      "voice_id": "IES4nrmZdUrIVNCMyQRA",
+      "voice_name": "Adam Multilingual",
+      "description": "Professional male narrator - Arabic capable",
+      "settings": {
+        "stability": 0.60,
+        "similarity_boost": 0.80,
+        "style": 0.25,
+        "use_speaker_boost": true
+      }
+    },
+    "master_captain": {
+      "voice_id": "VR6AewLTigWG4xSOukaG",
+      "voice_name": "Arnold",
+      "description": "Authoritative captain voice",
+      "settings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.40
+      }
+    },
+    "psc_officer": {
+      "voice_id": "ErXwobaYiN019PkySvjV",
+      "voice_name": "Antoni",
+      "description": "Serious inspector voice",
+      "settings": {
+        "stability": 0.70,
+        "similarity_boost": 0.80,
+        "style": 0.35
+      }
+    }
+  },
+
+  "model_id": "eleven_multilingual_v2",
+
+  "slides": [
+    {
+      "slide_id": "01_intro",
+      "slide_number": 1,
+      "title": "Lesson Introduction",
+      "audio_segments": [
+        {
+          "segment_id": "01_intro_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_01_intro_en.mp3",
+          "text": "Welcome aboard, future Master. Today we will examine a critical scenario that has caused detentions in ports across Europe and Asia. The topic: fire drill deficiencies during a Port State Control inspection."
+        },
+        {
+          "segment_id": "01_intro_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_01_intro_ar.mp3",
+          "text": "أهلاً بك يا كابتن المستقبل. اليوم سندرس سيناريو حرجاً تسبّب في احتجاز سفن في موانئ أوروبا وآسيا. الموضوع: قصور تدريبات الحريق أثناء تفتيش رقابة دولة الميناء."
+        }
+      ]
+    },
+
+    {
+      "slide_id": "02_scenario",
+      "slide_number": 2,
+      "title": "The Scenario",
+      "audio_segments": [
+        {
+          "segment_id": "02_scenario_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_02_scenario_en.mp3",
+          "text": "Port of Rotterdam. Eight o'clock in the morning. The vessel: Maritime Star, a forty-five thousand deadweight bulk carrier. A PSC officer has boarded for routine inspection. He turns to the Master and says..."
+        },
+        {
+          "segment_id": "02_psc_request_en",
+          "language": "en",
+          "voice": "psc_officer",
+          "filename": "slide_02_psc_request_en.mp3",
+          "text": "Captain, please show me the fire drill records for the last three months."
+        },
+        {
+          "segment_id": "02_findings_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_02_findings_en.mp3",
+          "text": "The Master opens the drill book and discovers three serious problems. First: the last fire drill was forty-five days ago. Second: two crew members signed attendance, but they were on shore leave that day. Third: the drill scenario was never described — only the words: drill conducted."
+        },
+        {
+          "segment_id": "02_scenario_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_02_scenario_ar.mp3",
+          "text": "ميناء روتردام. الساعة الثامنة صباحاً. السفينة: ماريتايم ستار، ناقلة بضائع جافة بحمولة خمسة وأربعين ألف طن. صعد ضابط PSC على متنها لتفتيش روتيني. يلتفت إلى الكابتن ويقول: كابتن، أرني سجلات تدريبات الحريق لآخر ثلاثة أشهر. يفتح الكابتن دفتر التدريبات ويكتشف ثلاث مشاكل خطيرة. أولاً: آخر تدريب حريق منذ خمسة وأربعين يوماً. ثانياً: بحّاران وقّعا الحضور، لكنهما كانا في إجازة شاطئ ذلك اليوم. ثالثاً: سيناريو التدريب لم يُوصَف — فقط كلمتان: تم إجراء التدريب."
+        }
+      ]
+    },
+
+    {
+      "slide_id": "03_wrong_action",
+      "slide_number": 3,
+      "title": "The Wrong Action",
+      "audio_segments": [
+        {
+          "segment_id": "03_wrong_intro_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_03_wrong_intro_en.mp3",
+          "text": "Under pressure, the Master makes a fatal mistake. He tries to cover up the truth."
+        },
+        {
+          "segment_id": "03_master_lie_en",
+          "language": "en",
+          "voice": "master_captain",
+          "filename": "slide_03_master_lie_en.mp3",
+          "text": "Inspector, the drill was done properly. Maybe the dates are wrong in the book. We do drills regularly."
+        },
+        {
+          "segment_id": "03_wrong_analysis_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_03_wrong_analysis_en.mp3",
+          "text": "Four critical mistakes in one statement. He lied about drill execution. He tried to justify a missed drill. He showed no transparency. And he provided no evidence — no photos, no scenarios, nothing."
+        },
+        {
+          "segment_id": "03_wrong_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_03_wrong_ar.mp3",
+          "text": "تحت الضغط، يرتكب الكابتن خطأً قاتلاً. يحاول التغطية على الحقيقة. يقول للمفتش: التدريب تم بشكل صحيح، ربما التواريخ خاطئة في الدفتر، نحن نقوم بالتدريبات بانتظام. أربعة أخطاء حرجة في جملة واحدة. كذب بشأن تنفيذ التدريب. حاول تبرير تدريب مفقود. لم يُظهر أي شفافية. ولم يقدّم أي دليل — لا صور، لا سيناريوهات، ولا شيء."
+        }
+      ]
+    },
+
+    {
+      "slide_id": "04_consequence",
+      "slide_number": 4,
+      "title": "The Consequence",
+      "audio_segments": [
+        {
+          "segment_id": "04_conseq_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_04_consequence_en.mp3",
+          "text": "The inspector immediately escalates. He issues two deficiency codes: zero four one zero eight for fire drills, and zero one two two zero for records. He applies action code thirty — grounds for detention. The vessel is detained at Rotterdam. Estimated daily loss: twenty-five thousand US dollars. The deficiency is published on the Paris MoU public database. The company is flagged as high risk. And the Master's certificate of competency may be affected. The legal basis is clear: SOLAS Chapter Three, Regulation nineteen, paragraphs three and five. And the ISM Code, Element eight."
+        },
+        {
+          "segment_id": "04_conseq_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_04_consequence_ar.mp3",
+          "text": "المفتش يصعّد فوراً. يُصدر رمزَي قصور: أربعة آلاف ومئة وثمانية لتدريبات الحريق، وألف ومئتين وعشرين للسجلات. يطبّق رمز الإجراء ثلاثين — سبب للاحتجاز. تُحتجز السفينة في روتردام. الخسارة اليومية المقدّرة: خمسة وعشرون ألف دولار أمريكي. يُنشر القصور في قاعدة بيانات Paris MoU العامة. تُصنَّف الشركة كعالية المخاطر. وقد تتأثر شهادة الكابتن. الأساس القانوني واضح: SOLAS الفصل الثالث، اللائحة التاسعة عشرة، الفقرتان ثلاثة وخمسة. ومدوّنة ISM، العنصر الثامن."
+        }
+      ]
+    },
+
+    {
+      "slide_id": "05_correct_action",
+      "slide_number": 5,
+      "title": "The Correct Action",
+      "audio_segments": [
+        {
+          "segment_id": "05_correct_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_05_correct_en.mp3",
+          "text": "Now, the correct approach. Step one — pre-arrival. Review drill records forty-eight hours before port. Conduct any missing drill within thirty days. Update SMS records with full scenarios. Brief your crew on PSC procedures. Step two — during inspection. Be transparent. Never lie. Show the drill book with detailed scenarios. Present photos and videos. Show risk assessments linked to drills. Demonstrate crew familiarity if requested. Step three — your records must show: date, time, location, scenario description, personnel involved, equipment tested, lessons learned, and the Master's signature."
+        },
+        {
+          "segment_id": "05_correct_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_05_correct_ar.mp3",
+          "text": "الآن، النهج الصحيح. الخطوة الأولى — قبل الوصول. راجع سجلات التدريبات قبل الميناء بثمان وأربعين ساعة. أجرِ أي تدريب مفقود خلال ثلاثين يوماً. حدّث سجلات SMS بسيناريوهات كاملة. وَعِّ طاقمك بإجراءات PSC. الخطوة الثانية — أثناء التفتيش. كن شفافاً. لا تكذب أبداً. أظهر دفتر التدريبات بسيناريوهات تفصيلية. قدّم الصور والفيديوهات. أظهر تقييمات المخاطر المرتبطة بالتدريبات. أظهر معرفة الطاقم إذا طُلب منك. الخطوة الثالثة — يجب أن تُظهر سجلاتك: التاريخ، الوقت، الموقع، وصف السيناريو، الأفراد المشاركين، المعدات المختبرة، الدروس المستفادة، وتوقيع الكابتن."
+        }
+      ]
+    },
+
+    {
+      "slide_id": "06_communication",
+      "slide_number": 6,
+      "title": "Standard Communication Dialogue",
+      "audio_segments": [
+        {
+          "segment_id": "06_comm_intro_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_06_comm_intro_en.mp3",
+          "text": "Now, listen to the professional dialogue. This is how a competent Master responds."
+        },
+        {
+          "segment_id": "06_psc_question_en",
+          "language": "en",
+          "voice": "psc_officer",
+          "filename": "slide_06_psc_question_en.mp3",
+          "text": "Captain, may I see your fire drill records for the last quarter?"
+        },
+        {
+          "segment_id": "06_master_response_en",
+          "language": "en",
+          "voice": "master_captain",
+          "filename": "slide_06_master_response_en.mp3",
+          "text": "Certainly, Inspector. Here is our Drill Record Book. We conducted four fire drills in the last three months. The most recent was on the fifteenth of last month — a simulated fire in the engine room main switchboard. I have photos and the post-drill debriefing report available. Would you like to review them?"
+        },
+        {
+          "segment_id": "06_psc_followup_en",
+          "language": "en",
+          "voice": "psc_officer",
+          "filename": "slide_06_psc_followup_en.mp3",
+          "text": "Yes, please. I would also like to verify crew familiarization."
+        },
+        {
+          "segment_id": "06_master_close_en",
+          "language": "en",
+          "voice": "master_captain",
+          "filename": "slide_06_master_close_en.mp3",
+          "text": "Of course. I will call the Chief Officer to demonstrate the muster procedure if needed. Our crew familiarization records are also in the SMS folder."
+        },
+        {
+          "segment_id": "06_comm_summary_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_06_comm_summary_ar.mp3",
+          "text": "لاحظ كيف ردّ الكابتن باحتراف. أجاب بثقة، قدّم الأرقام بدقة، وعرض الأدلة بنفسه قبل أن يُطلب منه. هذه هي لغة الكابتن الذي يحمي سفينته."
+        }
+      ]
+    },
+
+    {
+      "slide_id": "07_takeaways",
+      "slide_number": 7,
+      "title": "Key Takeaways",
+      "audio_segments": [
+        {
+          "segment_id": "07_takeaways_en",
+          "language": "en",
+          "voice": "narrator_en",
+          "filename": "slide_07_takeaways_en.mp3",
+          "text": "Five lessons to remember. One: fire drills must be conducted within thirty days of the last one. Two: records must be detailed — not just drill conducted. Three: never falsify signatures — this is a major deficiency. Four: be transparent with PSC officers — honesty prevents detention. Five: photos and scenarios are your best evidence. Stay safe, Captain."
+        },
+        {
+          "segment_id": "07_takeaways_ar",
+          "language": "ar",
+          "voice": "narrator_ar",
+          "filename": "slide_07_takeaways_ar.mp3",
+          "text": "خمسة دروس للتذكّر. أولاً: يجب إجراء تدريبات الحريق خلال ثلاثين يوماً من آخر تدريب. ثانياً: السجلات يجب أن تكون تفصيلية — ليس فقط تم إجراء تدريب. ثالثاً: لا تزوّر التوقيعات أبداً — هذا قصور كبير. رابعاً: كن شفافاً مع ضباط PSC — الصدق يمنع الاحتجاز. خامساً: الصور والسيناريوهات هي أفضل دليل لديك. ابقَ آمناً، يا كابتن."
+        }
+      ]
+    }
+  ]
+}
